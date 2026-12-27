@@ -2,11 +2,12 @@
 
 Wrong figures that [Elostirion](https://elostirion.us) found in public data and code, each with the program that shows it, what that program printed, and the source to compare it with.
 
-**Finance data and code**
+**Quantitative data and code**
 
 | Finding | Project | At the source | The tool showed | Where it stands |
 |:---|:---|---:|---:|:---|
 | **[A balance sheet asked for as of a day leaves out the amended filing](ELO-0001/v1)**<br>QuantumScape's total liabilities at 31 December 2020, asked for as of 10 May 2021 | [edgartools](https://github.com/dgunning/edgartools) | [713,293,000&nbsp;USD](https://www.sec.gov/Archives/edgar/data/1811414/000156459021025287/0001564590-21-025287-index.htm) | 23,594,000&nbsp;USD | [Reported, waiting](https://github.com/dgunning/edgartools/issues/2257) |
+| **[An inflation bond's index ratio ends one unit below the Treasury's](ELO-0003/v1)**<br>CUSIP 912810FD5, index ratio of 11 September 2026 | [FinanceToolkit](https://github.com/JerBouma/FinanceToolkit) | [2.06468](https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/tips_cpi_data_detail?fields=cusip,index_date,ref_cpi,index_ratio&filter=cusip:eq:912810FD5,index_date:eq:2026-09-11) | 2.06467 | [Fixed by Elostirion, merged by the project](https://github.com/JerBouma/FinanceToolkit/pull/1106) |
 
 ## Check one yourself
 
@@ -20,4 +21,4 @@ One folder for each finding, by its number, and in it one for each version: `v1`
 
 [Open an issue](https://github.com/elostirion-corp/findings/issues/new) and name the finding and the source. A finding that proves wrong is marked withdrawn, with the reason, and stays in the list.
 
-<sub>Aryan R., the founder, reads every report before it is sent and answers for it. The programs of the projects named here belong to their owners.</sub>
+<sub>Elostirion Corporation, being formed in Delaware, answers for every report it sends. The programs of the projects named here belong to their owners.</sub>

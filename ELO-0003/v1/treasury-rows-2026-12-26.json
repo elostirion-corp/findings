@@ -1,0 +1,72 @@
+{
+ "detail": [
+  {
+   "cusip": "912810FD5",
+   "original_issue_date": "1998-04-15",
+   "index_date": "2026-08-01",
+   "ref_cpi": "335.12300",
+   "index_ratio": "2.07199",
+   "pdf_link": "CPI_20260714.pdf",
+   "xml_link": "CPI_20260714.xml"
+  },
+  {
+   "cusip": "912810FD5",
+   "original_issue_date": "1998-04-15",
+   "index_date": "2026-08-02",
+   "ref_cpi": "335.08523",
+   "index_ratio": "2.07175",
+   "pdf_link": "CPI_20260714.pdf",
+   "xml_link": "CPI_20260714.xml"
+  },
+  {
+   "cusip": "912810FD5",
+   "original_issue_date": "1998-04-15",
+   "index_date": "2026-09-01",
+   "ref_cpi": "333.95200",
+   "index_ratio": "2.06475",
+   "pdf_link": "CPI_20260812.pdf",
+   "xml_link": "CPI_20260812.xml"
+  },
+  {
+   "cusip": "912810FD5",
+   "original_issue_date": "1998-04-15",
+   "index_date": "2026-09-11",
+   "ref_cpi": "333.94067",
+   "index_ratio": "2.06468",
+   "pdf_link": "CPI_20260812.pdf",
+   "xml_link": "CPI_20260812.xml"
+  },
+  {
+   "cusip": "912810FD5",
+   "original_issue_date": "1998-04-15",
+   "index_date": "2026-09-12",
+   "ref_cpi": "333.93953",
+   "index_ratio": "2.06467",
+   "pdf_link": "CPI_20260812.pdf",
+   "xml_link": "CPI_20260812.xml"
+  },
+  {
+   "cusip": "912810FD5",
+   "original_issue_date": "1998-04-15",
+   "index_date": "2026-11-12",
+   "ref_cpi": "335.69867",
+   "index_ratio": "2.07555",
+   "pdf_link": "CPI_20261014.pdf",
+   "xml_link": "CPI_20261014.xml"
+  }
+ ],
+ "summary": [
+  {
+   "cusip": "912810FD5",
+   "interest_rate": "3.625000",
+   "security_term": "30-Year",
+   "original_auction_date": "1998-04-08",
+   "maturity_date": "2028-04-15",
+   "series": "TIPS of April 2028",
+   "original_issue_date": "1998-04-15",
+   "dated_date": "1998-04-15",
+   "ref_cpi_on_dated_date": "161.740000",
+   "additional_issue_date": "null"
+  }
+ ]
+}

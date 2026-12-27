@@ -1,0 +1,8 @@
+rows: treasury-rows-2026-12-26.json
+financetoolkit 2.4.5 | pandas 3.1.2 | Python 3.13.17
+CUSIP 912810FD5, reference CPI on its dated date 1998-04-15: 161.740000
+  2026-09-01  reference CPI 333.95200  cut to six 2.064745  rounded 2.06475  Treasury 2.06475  get_index_ratio 2.06474  DIFFERS
+  2026-09-11  reference CPI 333.94067  cut to six 2.064675  rounded 2.06468  Treasury 2.06468  get_index_ratio 2.06467  DIFFERS
+  2026-09-12  reference CPI 333.93953  cut to six 2.064668  rounded 2.06467  Treasury 2.06467  get_index_ratio 2.06467  same
+  2026-11-12  reference CPI 335.69867  cut to six 2.075545  rounded 2.07555  Treasury 2.07555  get_index_ratio 2.07554  DIFFERS
+Reference CPI of 2026-08-02 from the CPI of May 335.123 and June 333.952: Treasury 335.08523  get_reference_cpi 335.08522  DIFFERS
