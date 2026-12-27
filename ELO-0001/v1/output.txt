@@ -1,0 +1,57 @@
+edgartools 6.8.0 | Python 3.13.17 | the SEC's company facts, live
+
+Every filing in that data that states total liabilities at 2020-12-31, up to 2021-05-17:
+  2021-02-23  10-K   0001564590-21-007621     23,594,000
+  2021-05-07  10-K/A 0001564590-21-025287    713,293,000
+  2021-05-17  10-Q   0001564590-21-028149    713,293,000
+
+balance_sheet(as_of=day):
+  2021-05-06     23,594,000  at 2020-12-31, from the 10-K filed 2021-02-23
+  2021-05-07     23,594,000  at 2020-12-31, from the 10-K filed 2021-02-23
+  2021-05-10     23,594,000  at 2020-12-31, from the 10-K filed 2021-02-23
+  2021-05-16     23,594,000  at 2020-12-31, from the 10-K filed 2021-02-23
+  2021-05-17    320,737,000  at 2021-03-31, from the 10-Q filed 2021-05-17
+
+The same with filed_by=day as well:
+  2021-05-10     23,594,000  at 2020-12-31, from the 10-K filed 2021-02-23
+
+balance_sheet(periods=1, filed_by=day), which shows the corrected figure:
+  2021-05-10    713,293,000
+
+Why: as_of(day).latest_instant(), the query beneath it:
+  facts in the order listed            23,594,000  filed 2021-02-23, 26 lines
+  the same facts, order reversed      713,293,000  filed 2021-05-07, 26 lines
+  with latest_filed_per_period()      713,293,000  filed 2021-05-07, 26 lines
+
+What a reader sees by default, balance_sheet(as_of=day):
+
+QUANTUMSCAPE CORPORATION - BalanceSheet
+=======================================
+                                                   As of 2021-05-10
+label                                                              
+Accounts Payable, Current                                $5,383,000
+Accrued Liabilities, Current                             $2,701,000
+Accumulated Other Comprehensive Income (Loss), ...         $-31,000
+Additional Paid in Capital, Common Stock              2,437,242,000
+Assets                                               $1,066,769,000
+Assets, Current                                      $1,009,168,000
+Cash and Cash Equivalents, at Carrying Value           $113,216,000
+Common Stock, Value, Issued                                  36,000
+Deferred Tax Liabilities, Net                            $6,272,000
+Liabilities                                             $23,594,000
+Liabilities and Equity                               $1,066,769,000
+Liabilities, Current                                    $12,350,000
+Marketable Securities, Current                         $884,336,000
+Operating Lease, Liability, Current                      $1,220,000
+Operating Lease, Liability, Noncurrent                  $11,244,000
+Operating Lease, Right-of-Use Asset                     $11,712,000
+Other Assets, Noncurrent                                 $2,193,000
+Preferred Stock, Shares Authorized                     $100,000,000
+Preferred Stock, Shares Issued                                   $0
+Prepaid Expense and Other Assets, Current               $11,616,000
+Property, Plant and Equipment, Net                      $43,696,000
+Redeemable Noncontrolling Interest, Equity, Car...       $1,704,000
+Retained Earnings (Accumulated Deficit)             $-1,395,776,000
+Stockholders' Equity Attributable to Parent          $1,041,471,000
+Cash                                                     $1,002,785
+Redeemable Noncontrolling Interest, Equity, Com...     $216,976,680

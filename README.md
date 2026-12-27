@@ -1,0 +1,23 @@
+# Findings
+
+Wrong figures that [Elostirion](https://elostirion.us) found in public data and code, each with the program that shows it, what that program printed, and the source to compare it with.
+
+**Finance data and code**
+
+| Finding | Project | At the source | The tool showed | Where it stands |
+|:---|:---|---:|---:|:---|
+| **[A balance sheet asked for as of a day leaves out the amended filing](ELO-0001/v1)**<br>QuantumScape's total liabilities at 31 December 2020, asked for as of 10 May 2021 | [edgartools](https://github.com/dgunning/edgartools) | [713,293,000&nbsp;USD](https://www.sec.gov/Archives/edgar/data/1811414/000156459021025287/0001564590-21-025287-index.htm) | 23,594,000&nbsp;USD | [Reported, waiting](https://github.com/dgunning/edgartools/issues/2257) |
+
+## Check one yourself
+
+Open its folder and read its `README.md`: the two figures, one line to install, one to run. Then compare what you see with `output.txt` and with the source.
+
+## How it is laid out
+
+One folder for each finding, by its number, and in it one for each version: `v1`, then `v2`. A version is never changed: a correction is a new one beside it. `SHA256SUMS` holds the SHA-256 of every file.
+
+## If we are wrong
+
+[Open an issue](https://github.com/elostirion-corp/findings/issues/new) and name the finding and the source. A finding that proves wrong is marked withdrawn, with the reason, and stays in the list.
+
+<sub>Elostirion stays accountable for any AI-assisted work. Aryan R., the founder, reads every report before it is sent and answers for it. The programs of the projects named here belong to their owners.</sub>
