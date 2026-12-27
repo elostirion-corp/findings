@@ -1,0 +1,26 @@
+MathArena's marker at d98156f, with sympy 1.14.0 and antlr4-python3-runtime 4.11.1
+arxivmath-0426 problem 26, row 733, DeepSeek-V4.1-Flash (Max): published incorrect, marked incorrect; read as a function: s in the answer; with \cdot correct; the same value in row 56: published correct
+arxivmath-0426 problem 26, row 734, DeepSeek-V4.1-Flash (Max): published incorrect, marked incorrect; read as a function: s in the answer; with \cdot correct; the same value in row 56: published correct
+arxivmath-0426 problem 26, row 735, DeepSeek-V4.1-Flash (Max): published incorrect, marked incorrect; read as a function: s in the answer; with \cdot correct; the same value in row 56: published correct
+arxivmath-0426 problem 26, row 2171, Qwen3.6-35B: published incorrect, marked incorrect; read as a function: s in the answer; with \cdot correct; the same value in row 56: published correct
+arxivmath-0526 problem 10, row 519, Claude-Opus-5.5 (max): published incorrect, marked incorrect; read as a function: N in the answer; with \cdot correct; the same value in row 279: published correct
+arxivmath-0526 problem 10, row 520, Claude-Opus-5.5 (max): published incorrect, marked incorrect; read as a function: N in the answer; with \cdot correct; the same value in row 279: published correct
+arxivmath-0526 problem 10, row 521, Claude-Opus-5.5 (max): published incorrect, marked incorrect; read as a function: N in the answer; with \cdot correct; the same value in row 279: published correct
+arxivmath-0526 problem 10, row 2363, GLM 5.3 Flash: published incorrect, marked incorrect; read as a function: N in the answer; with \cdot correct; the same value in row 279: published correct
+arxivmath-0526 problem 10, row 2364, GLM 5.3 Flash: published incorrect, marked incorrect; read as a function: N in the answer; with \cdot correct; the same value in row 1199: published correct
+arxivmath-0526 problem 10, row 2869, Qwen3.6-35B: published incorrect, marked incorrect; read as a function: N in the answer; with \cdot correct; the same value in row 41: published correct
+arxivmath-0526 problem 27, row 1801, GPT-6 Sol (max): published incorrect, marked incorrect; read as a function: D in the answer; with \cdot correct; the same value in row 144: published correct
+arxivmath-0526 problem 27, row 1802, GPT-6 Sol (max): published incorrect, marked incorrect; read as a function: D in the answer; with \cdot correct; the same value in row 144: published correct
+arxivmath-0526 problem 27, row 1803, GPT-6 Sol (max): published incorrect, marked incorrect; read as a function: D in the answer; with \cdot correct; the same value in row 144: published correct
+arxivmath-0526 problem 27, row 2353, GLM 5.3 Flash: published incorrect, marked incorrect; read as a function: D in the answer; with \cdot correct; the same value in row 144: published correct
+arxivmath-0626 problem 6, row 1100, Claude-Opus-4.8 (max): published incorrect, marked incorrect; read as a function: n in the right answer; with \cdot correct; the same value in row 138: published correct
+arxivmath-0626 problem 6, row 1101, Claude-Opus-4.8 (max): published incorrect, marked incorrect; read as a function: n in the right answer; with \cdot correct; the same value in row 138: published correct
+arxivmath-0626 problem 6, row 1244, DeepSeek-v4-Flash (max): published incorrect, marked incorrect; read as a function: n in the right answer; with \cdot correct; the same value in row 138: published correct
+arxivmath-0626 problem 6, row 3120, GLM 5.3 Flash (max): published incorrect, marked incorrect; read as a function: n in the right answer; with \cdot correct; the same value in row 138: published correct
+the last value equals MathArena's right answer by exact algebra: 18
+the same value is marked correct by MathArena in another row of the set: 18 (paired with 6 rows)
+these answers are marked correct by MathArena, as published: 0
+by its marker at the commit above: 0, and with the \cdot: 18
+of those 6 rows, marked correct by its marker at the commit above: 0
+a letter before a bracket is read as a function in the answer: 14, in the right answer: 4
+times the marker warned or read nothing: 0

@@ -14,10 +14,11 @@ Wrong figures that [Elostirion](https://elostirion.us) found in public data and 
 | Finding | Project | At the source | The tool showed | Where it stands |
 |:---|:---|---:|---:|:---|
 | **[A right answer written in two equal forms can be marked wrong](ELO-0004/v1)**<br>Answers whose last box holds a chain a = b = c, each value marked right alone, ArXivMath, January and February 2026 | [inspect_ai](https://github.com/UKGovernmentBEIS/inspect_ai) | [31](https://huggingface.co/datasets?author=MathArena&search=arxivmath-0) | 0 | [Deferred by the project](https://github.com/UKGovernmentBEIS/inspect_ai/issues/7641) |
+| **[Right answers marked wrong: a product is read as a function](ELO-0005/v1)**<br>Answers whose last value MathArena marks right in another row of the same set, ArXivMath, April to June 2026 | [matharena](https://github.com/eth-sri/matharena) | [18](https://huggingface.co/datasets?author=MathArena&search=arxivmath-0) | 0 | [Reported, waiting](https://github.com/eth-sri/matharena/issues/54) |
 
 ## Check one yourself
 
-Open its folder and read its `README.md`: the two figures, one line to install, one to run. Then compare what you see with `output.txt` and with the source.
+Open its folder and read its `README.md`: the two figures, and the lines to install and run it. Then compare what you see with `output.txt` and with the source.
 
 ## How it is laid out
 
