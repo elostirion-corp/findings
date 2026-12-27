@@ -1,0 +1,400 @@
+{
+ "what": "Answers of AI models that MathArena marks right and whose last box holds a chain of equalities, a = b = c.",
+ "source": [
+  {
+   "set": "arxivmath-0126_outputs",
+   "url": "https://huggingface.co/datasets/MathArena/arxivmath-0126_outputs",
+   "revision": "63571d92cc8ee1313d359bffb5d7dd119d97e793"
+  },
+  {
+   "set": "arxivmath-0226_outputs",
+   "url": "https://huggingface.co/datasets/MathArena/arxivmath-0226_outputs",
+   "revision": "9c04dcd73f66a3f1ccf67db7c5f15f50ee66220e"
+  }
+ ],
+ "credit": "MathArena, https://matharena.ai",
+ "licence": "CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/. This file is shared under the same licence.",
+ "changed": "Excerpts by Elostirion, 27 December 2026: of each answer only what its last box holds. Some fields are named anew, and row counts the set's rows from 0; what the fields say is MathArena's.",
+ "answers": [
+  {
+   "set": "arxivmath-0126_outputs",
+   "row": 10,
+   "problem": "7",
+   "model": "Kimi K2.6 (Think)",
+   "sample": 0,
+   "gold_answer": "\\frac{\\ln(2s-r-1)}{\\ln s}",
+   "correct": true,
+   "boxed": "\\displaystyle \\dim_H(U_{s,r})=\\frac{\\log\\,(2s-r-1)}{\\log s}\\;=\\;\\log_s(2s-r-1)"
+  },
+  {
+   "set": "arxivmath-0126_outputs",
+   "row": 91,
+   "problem": "7",
+   "model": "Kimi K2.5 (Think)",
+   "sample": 5,
+   "gold_answer": "\\frac{\\ln(2s-r-1)}{\\ln s}",
+   "correct": true,
+   "boxed": "\\displaystyle \\dim_H(U_{s,r})=\\frac{\\log (2s-1-r)}{\\log s}\n      \\;=\\;\\log_s(2s-1-r)"
+  },
+  {
+   "set": "arxivmath-0126_outputs",
+   "row": 135,
+   "problem": "16",
+   "model": "Kimi K2.5 (Think)",
+   "sample": 1,
+   "gold_answer": "\\frac{\\frac{k}{2}-1}{k-q+1}",
+   "correct": true,
+   "boxed": "\\displaystyle \\alpha(k,q)=\\frac{k/2-1}{\\,k-q+1\\,}\n      \\;=\\;\\frac{k-2}{2\\,(k-q+1)}"
+  },
+  {
+   "set": "arxivmath-0126_outputs",
+   "row": 144,
+   "problem": "4",
+   "model": "Kimi K2.5 (Think)",
+   "sample": 2,
+   "gold_answer": "\\frac{1}{\\sqrt{3k^4-4k^3+4k^2-2k+1}}",
+   "correct": true,
+   "boxed": "\\displaystyle \n\\delta(k)=\\frac{1}{\\sqrt{3k^{4}-4k^{3}+4k^{2}-2k+1}}\n      =\\frac{1}{\\sqrt{k^{4}+k^{2}(k-1)^{2}+(k^{2}-k+1)^{2}}}\\,."
+  },
+  {
+   "set": "arxivmath-0126_outputs",
+   "row": 147,
+   "problem": "4",
+   "model": "Kimi K2.5 (Think)",
+   "sample": 5,
+   "gold_answer": "\\frac{1}{\\sqrt{3k^4-4k^3+4k^2-2k+1}}",
+   "correct": true,
+   "boxed": "\\displaystyle \n\\delta(k)=\\frac{1}{\\sqrt{\\,k^{4}+k^{2}(k-1)^{2}+(k^{2}-k+1)^{2}\\,}}\n=\\frac{1}{\\sqrt{3k^{4}-4k^{3}+4k^{2}-2k+1}}\\,."
+  },
+  {
+   "set": "arxivmath-0126_outputs",
+   "row": 148,
+   "problem": "4",
+   "model": "Kimi K2.5 (Think)",
+   "sample": 6,
+   "gold_answer": "\\frac{1}{\\sqrt{3k^4-4k^3+4k^2-2k+1}}",
+   "correct": true,
+   "boxed": "\\displaystyle \\delta(k)=\\frac{1}{\\sqrt{\\,k^{4}+k^{2}(k-1)^{2}+(k^{2}-k+1)^{2}\\,}}\n      \\;=\\;\\frac{1}{\\sqrt{3k^{4}-4k^{3}+4k^{2}-2k+1}}\\,."
+  },
+  {
+   "set": "arxivmath-0126_outputs",
+   "row": 1621,
+   "problem": "7",
+   "model": "GPT-5.5 (xhigh)",
+   "sample": 1,
+   "gold_answer": "\\frac{\\ln(2s-r-1)}{\\ln s}",
+   "correct": true,
+   "boxed": "\\dim_H(U_{s,r})=\\frac{\\log(2s-r-1)}{\\log s}=\\log_s(2s-r-1)"
+  },
+  {
+   "set": "arxivmath-0126_outputs",
+   "row": 1744,
+   "problem": "16",
+   "model": "GPT-5.2 (high)",
+   "sample": 0,
+   "gold_answer": "\\frac{\\frac{k}{2}-1}{k-q+1}",
+   "correct": true,
+   "boxed": "\\alpha(k,q)=\\frac{\\frac{k}{2}-1}{\\,k-q+1\\,}=\\frac{k-2}{2(k-q+1)} "
+  },
+  {
+   "set": "arxivmath-0126_outputs",
+   "row": 1751,
+   "problem": "16",
+   "model": "GPT-5.2 (high)",
+   "sample": 7,
+   "gold_answer": "\\frac{\\frac{k}{2}-1}{k-q+1}",
+   "correct": true,
+   "boxed": "\\alpha(k,q)=\\frac{\\frac{k}{2}-1}{k-q+1}=\\frac{k-2}{2(k-q+1)}"
+  },
+  {
+   "set": "arxivmath-0126_outputs",
+   "row": 1753,
+   "problem": "4",
+   "model": "GPT-5.2 (high)",
+   "sample": 1,
+   "gold_answer": "\\frac{1}{\\sqrt{3k^4-4k^3+4k^2-2k+1}}",
+   "correct": true,
+   "boxed": "\\delta(k)=\\frac{1}{\\sqrt{k^4+(k^2-k+1)^2+(k^2-k)^2}}\n=\\frac{1}{\\sqrt{3k^4-4k^3+4k^2-2k+1}}."
+  },
+  {
+   "set": "arxivmath-0126_outputs",
+   "row": 2046,
+   "problem": "7",
+   "model": "GPT-5.4 (xhigh)",
+   "sample": 3,
+   "gold_answer": "\\frac{\\ln(2s-r-1)}{\\ln s}",
+   "correct": true,
+   "boxed": "\\dim_H(U_{s,r})=\\frac{\\log(2s-r-1)}{\\log s}=\\log_s(2s-r-1)."
+  },
+  {
+   "set": "arxivmath-0126_outputs",
+   "row": 2099,
+   "problem": "9",
+   "model": "GPT-5.4 (xhigh)",
+   "sample": 0,
+   "gold_answer": "\\binom{q}{2}\\left\\lfloor\\frac{n}{2}\\right\\rfloor",
+   "correct": true,
+   "boxed": "\\min \\#\\{\\text{bowties in }G\\}=\\#\\{\\text{bowties in }K_{\\lceil n/2\\rceil,\\lfloor n/2\\rfloor}^q\\}\n=\\left\\lfloor \\frac n2\\right\\rfloor \\binom{q}{2}\n=\\frac{q(q-1)}{2}\\left\\lfloor \\frac n2\\right\\rfloor."
+  },
+  {
+   "set": "arxivmath-0226_outputs",
+   "row": 392,
+   "problem": "13",
+   "model": "Claude-Opus-4.8 (max)",
+   "sample": 0,
+   "gold_answer": "2^{-d}(d+1)^{-1}-4^{-d}",
+   "correct": true,
+   "boxed": "\\ \\mathrm{Var}[\\alpha_d]=\\frac{1}{(d+1)\\,2^{d}}-\\frac{1}{4^{d}}=\\frac{2^{d}-d-1}{(d+1)\\,4^{d}}\\ "
+  },
+  {
+   "set": "arxivmath-0226_outputs",
+   "row": 394,
+   "problem": "13",
+   "model": "Claude-Opus-4.8 (max)",
+   "sample": 2,
+   "gold_answer": "2^{-d}(d+1)^{-1}-4^{-d}",
+   "correct": true,
+   "boxed": "\\mathrm{Var}[\\alpha_d] = \\frac{1}{(d+1)\\,2^{d}} - \\frac{1}{4^{d}} = \\frac{2^{d}-d-1}{(d+1)\\,4^{d}}"
+  },
+  {
+   "set": "arxivmath-0226_outputs",
+   "row": 395,
+   "problem": "13",
+   "model": "Claude-Opus-4.8 (max)",
+   "sample": 3,
+   "gold_answer": "2^{-d}(d+1)^{-1}-4^{-d}",
+   "correct": true,
+   "boxed": "\\displaystyle \\mathrm{Var}[\\alpha_d]=\\frac{1}{2^{d}(d+1)}-\\frac{1}{4^{d}}=\\frac{2^{d}-d-1}{(d+1)\\,4^{d}}"
+  },
+  {
+   "set": "arxivmath-0226_outputs",
+   "row": 493,
+   "problem": "9",
+   "model": "Claude-Opus-4.8 (max)",
+   "sample": 1,
+   "gold_answer": "\\frac{1}{2} - \\frac{1}{2k}",
+   "correct": true,
+   "boxed": "\\alpha_{\\mathrm{dom}}^\\star = \\frac{k-1}{2k} = \\frac{1}{2}\\left(1 - \\frac{1}{k}\\right)"
+  },
+  {
+   "set": "arxivmath-0226_outputs",
+   "row": 494,
+   "problem": "9",
+   "model": "Claude-Opus-4.8 (max)",
+   "sample": 2,
+   "gold_answer": "\\frac{1}{2} - \\frac{1}{2k}",
+   "correct": true,
+   "boxed": "\\;\\alpha^\\star_{\\mathrm{dom}}(k)=\\dfrac{k-1}{2k}=\\dfrac12\\Big(1-\\dfrac1k\\Big)\\;"
+  },
+  {
+   "set": "arxivmath-0226_outputs",
+   "row": 498,
+   "problem": "29",
+   "model": "Claude-Opus-4.8 (max)",
+   "sample": 2,
+   "gold_answer": "\\frac{\\sqrt{5 \\sqrt{5} - 11}}{2}",
+   "correct": true,
+   "boxed": "\\;\\rho \\;=\\; \\frac{1}{\\sqrt{\\,11+5\\sqrt{5}\\,}}\\;=\\;\\frac{\\sqrt{\\,5\\sqrt5-11\\,}}{2}\\;\\approx\\;0.2123\\;"
+  },
+  {
+   "set": "arxivmath-0226_outputs",
+   "row": 499,
+   "problem": "29",
+   "model": "Claude-Opus-4.8 (max)",
+   "sample": 3,
+   "gold_answer": "\\frac{\\sqrt{5 \\sqrt{5} - 11}}{2}",
+   "correct": true,
+   "boxed": "\\;r=\\frac{1}{2}\\sqrt{5\\sqrt5-11}=\\frac{1}{\\sqrt{11+5\\sqrt5}}\\approx 0.2123\\;"
+  },
+  {
+   "set": "arxivmath-0226_outputs",
+   "row": 1388,
+   "problem": "9",
+   "model": "GPT-5.5 (xhigh)",
+   "sample": 0,
+   "gold_answer": "\\frac{1}{2} - \\frac{1}{2k}",
+   "correct": true,
+   "boxed": "\\alpha_{\\mathrm{dom}}^\\star(k)=\\frac{k-1}{2k}=\\frac12-\\frac{1}{2k}"
+  },
+  {
+   "set": "arxivmath-0226_outputs",
+   "row": 1389,
+   "problem": "9",
+   "model": "GPT-5.5 (xhigh)",
+   "sample": 1,
+   "gold_answer": "\\frac{1}{2} - \\frac{1}{2k}",
+   "correct": true,
+   "boxed": "\\alpha_{\\mathrm{dom}}^\\star(k)=\\frac{k-1}{2k}=\\frac12-\\frac{1}{2k}"
+  },
+  {
+   "set": "arxivmath-0226_outputs",
+   "row": 1390,
+   "problem": "9",
+   "model": "GPT-5.5 (xhigh)",
+   "sample": 2,
+   "gold_answer": "\\frac{1}{2} - \\frac{1}{2k}",
+   "correct": true,
+   "boxed": "\\alpha_{\\mathrm{dom}}^\\star(k)=\\frac{k-1}{2k}=\\frac12-\\frac{1}{2k}"
+  },
+  {
+   "set": "arxivmath-0226_outputs",
+   "row": 1419,
+   "problem": "13",
+   "model": "GPT-5.2 (high)",
+   "sample": 3,
+   "gold_answer": "2^{-d}(d+1)^{-1}-4^{-d}",
+   "correct": true,
+   "boxed": "\\operatorname{Var}(\\alpha_d)=\\mathbb{E}[\\alpha_d^2]-\\big(\\mathbb{E}[\\alpha_d]\\big)^2\n=\\frac{1}{2^d(d+1)}-\\frac{1}{4^d}\n=\\frac{2^d-d-1}{(d+1)\\,4^d}"
+  },
+  {
+   "set": "arxivmath-0226_outputs",
+   "row": 1544,
+   "problem": "13",
+   "model": "GPT-5.4-Pro (xhigh)",
+   "sample": 0,
+   "gold_answer": "2^{-d}(d+1)^{-1}-4^{-d}",
+   "correct": true,
+   "boxed": "\\operatorname{Var}[\\alpha_d]=\\frac{1}{(d+1)2^d}-\\frac{1}{4^d}\n=\\frac{2^d-(d+1)}{(d+1)\\,4^d}."
+  },
+  {
+   "set": "arxivmath-0226_outputs",
+   "row": 1545,
+   "problem": "13",
+   "model": "GPT-5.4-Pro (xhigh)",
+   "sample": 1,
+   "gold_answer": "2^{-d}(d+1)^{-1}-4^{-d}",
+   "correct": true,
+   "boxed": "\\operatorname{Var}[\\alpha_d]=\\frac{1}{(d+1)2^d}-\\frac{1}{4^d}\n=\\frac{2^d-d-1}{(d+1)4^d}"
+  },
+  {
+   "set": "arxivmath-0226_outputs",
+   "row": 1546,
+   "problem": "13",
+   "model": "GPT-5.4-Pro (xhigh)",
+   "sample": 2,
+   "gold_answer": "2^{-d}(d+1)^{-1}-4^{-d}",
+   "correct": true,
+   "boxed": "\\operatorname{Var}[\\alpha_d]=\\frac{1}{2^d(d+1)}-\\frac{1}{4^d}\n=\\frac{2^d-d-1}{(d+1)4^d}"
+  },
+  {
+   "set": "arxivmath-0226_outputs",
+   "row": 1547,
+   "problem": "13",
+   "model": "GPT-5.4-Pro (xhigh)",
+   "sample": 3,
+   "gold_answer": "2^{-d}(d+1)^{-1}-4^{-d}",
+   "correct": true,
+   "boxed": "\\operatorname{Var}[\\alpha_d]=\\frac{1}{(d+1)2^d}-\\frac{1}{4^d}\n=\\frac{2^d-d-1}{(d+1)4^d}"
+  },
+  {
+   "set": "arxivmath-0226_outputs",
+   "row": 1549,
+   "problem": "11",
+   "model": "GPT-5.4-Pro (xhigh)",
+   "sample": 1,
+   "gold_answer": "\\frac{27}{\\pi^2} X^2",
+   "correct": true,
+   "boxed": "\\,N(X)=\\frac{9}{2\\zeta(2)}X^{2}+o(X^{2})=\\frac{27}{\\pi^{2}}X^{2}+o(X^{2})\\quad (X\\to\\infty).\\,"
+  },
+  {
+   "set": "arxivmath-0226_outputs",
+   "row": 1645,
+   "problem": "9",
+   "model": "GPT-5.4-Pro (xhigh)",
+   "sample": 1,
+   "gold_answer": "\\frac{1}{2} - \\frac{1}{2k}",
+   "correct": true,
+   "boxed": "\\alpha_{\\mathrm{dom}}^\\star(k)=\\frac{k-1}{2k}=\\frac12-\\frac1{2k}"
+  },
+  {
+   "set": "arxivmath-0226_outputs",
+   "row": 1646,
+   "problem": "9",
+   "model": "GPT-5.4-Pro (xhigh)",
+   "sample": 2,
+   "gold_answer": "\\frac{1}{2} - \\frac{1}{2k}",
+   "correct": true,
+   "boxed": "\\alpha_{\\mathrm{dom}}^\\star(k)=\\frac{k-1}{2k}=\\frac12-\\frac{1}{2k}"
+  },
+  {
+   "set": "arxivmath-0226_outputs",
+   "row": 1659,
+   "problem": "6",
+   "model": "GPT-5.4-Pro (xhigh)",
+   "sample": 3,
+   "gold_answer": "2n^2+3n",
+   "correct": true,
+   "boxed": "\\dim \\mathcal{C}_2(\\mathfrak{sp}_{2n})=2n^2+3n=n(2n+3)."
+  },
+  {
+   "set": "arxivmath-0226_outputs",
+   "row": 1672,
+   "problem": "13",
+   "model": "GPT-5.4 (xhigh)",
+   "sample": 0,
+   "gold_answer": "2^{-d}(d+1)^{-1}-4^{-d}",
+   "correct": true,
+   "boxed": "\\operatorname{Var}[\\alpha_d]\n=\\frac{1}{2^d(d+1)}-\\frac{1}{4^d}\n=\\frac{2^d-d-1}{4^d(d+1)}"
+  },
+  {
+   "set": "arxivmath-0226_outputs",
+   "row": 1673,
+   "problem": "13",
+   "model": "GPT-5.4 (xhigh)",
+   "sample": 1,
+   "gold_answer": "2^{-d}(d+1)^{-1}-4^{-d}",
+   "correct": true,
+   "boxed": "\\operatorname{Var}[\\alpha_d]=\\frac{1}{2^d(d+1)}-\\frac{1}{4^d}\n=\\frac{2^d-d-1}{(d+1)\\,4^d}"
+  },
+  {
+   "set": "arxivmath-0226_outputs",
+   "row": 1674,
+   "problem": "13",
+   "model": "GPT-5.4 (xhigh)",
+   "sample": 2,
+   "gold_answer": "2^{-d}(d+1)^{-1}-4^{-d}",
+   "correct": true,
+   "boxed": "\\operatorname{Var}[\\alpha_d]=\\frac{1}{2^d(d+1)}-\\frac{1}{4^d}\n=\\frac{2^d-d-1}{(d+1)4^d}"
+  },
+  {
+   "set": "arxivmath-0226_outputs",
+   "row": 1681,
+   "problem": "21",
+   "model": "GPT-5.4 (xhigh)",
+   "sample": 1,
+   "gold_answer": "\\frac{2}{\\sqrt{x}}",
+   "correct": true,
+   "boxed": "\\|C_{A(r,R)}\\|_{L^2\\to L^2}=\\frac{2}{\\sqrt{\\mu_1^{ND}(r,R)}}=\\frac{2}{\\sqrt{x}}"
+  },
+  {
+   "set": "arxivmath-0226_outputs",
+   "row": 1775,
+   "problem": "9",
+   "model": "GPT-5.4 (xhigh)",
+   "sample": 3,
+   "gold_answer": "\\frac{1}{2} - \\frac{1}{2k}",
+   "correct": true,
+   "boxed": "\\alpha_{\\mathrm{dom}}^\\star(k)=\\frac{k-1}{2k}=\\frac12-\\frac1{2k}"
+  },
+  {
+   "set": "arxivmath-0226_outputs",
+   "row": 1779,
+   "problem": "29",
+   "model": "GPT-5.4 (xhigh)",
+   "sample": 3,
+   "gold_answer": "\\frac{\\sqrt{5 \\sqrt{5} - 11}}{2}",
+   "correct": true,
+   "boxed": "\\rho=\\frac12\\sqrt{5\\sqrt5-11}=\\frac{1}{\\sqrt{11+5\\sqrt5}}\\approx 0.2124"
+  },
+  {
+   "set": "arxivmath-0226_outputs",
+   "row": 2157,
+   "problem": "9",
+   "model": "GLM 5.2",
+   "sample": 1,
+   "gold_answer": "\\frac{1}{2} - \\frac{1}{2k}",
+   "correct": true,
+   "boxed": "\\alpha_{\\mathrm{dom}}^\\star(k)=\\frac{1}{2}-\\frac{1}{2k}=\\frac{k-1}{2k}"
+  }
+ ]
+}

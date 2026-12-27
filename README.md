@@ -9,6 +9,12 @@ Wrong figures that [Elostirion](https://elostirion.us) found in public data and 
 | **[A balance sheet asked for as of a day leaves out the amended filing](ELO-0001/v1)**<br>QuantumScape's total liabilities at 31 December 2020, asked for as of 10 May 2021 | [edgartools](https://github.com/dgunning/edgartools) | [713,293,000&nbsp;USD](https://www.sec.gov/Archives/edgar/data/1811414/000156459021025287/0001564590-21-025287-index.htm) | 23,594,000&nbsp;USD | [Reported, waiting](https://github.com/dgunning/edgartools/issues/2257) |
 | **[An inflation bond's index ratio ends one unit below the Treasury's](ELO-0003/v1)**<br>CUSIP 912810FD5, index ratio of 11 September 2026 | [FinanceToolkit](https://github.com/JerBouma/FinanceToolkit) | [2.06468](https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/tips_cpi_data_detail?fields=cusip,index_date,ref_cpi,index_ratio&filter=cusip:eq:912810FD5,index_date:eq:2026-09-11) | 2.06467 | [Fixed by Elostirion, merged by the project](https://github.com/JerBouma/FinanceToolkit/pull/1106) |
 
+**AI evaluation**
+
+| Finding | Project | At the source | The tool showed | Where it stands |
+|:---|:---|---:|---:|:---|
+| **[A right answer written in two equal forms can be marked wrong](ELO-0004/v1)**<br>Answers whose last box holds a chain a = b = c, each value marked right alone, ArXivMath, January and February 2026 | [inspect_ai](https://github.com/UKGovernmentBEIS/inspect_ai) | [31](https://huggingface.co/datasets?author=MathArena&search=arxivmath-0) | 0 | [Deferred by the project](https://github.com/UKGovernmentBEIS/inspect_ai/issues/7641) |
+
 ## Check one yourself
 
 Open its folder and read its `README.md`: the two figures, one line to install, one to run. Then compare what you see with `output.txt` and with the source.

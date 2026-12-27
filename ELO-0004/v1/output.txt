@@ -1,0 +1,43 @@
+inspect-ai 0.3.298
+arxivmath-0126 problem 7, Kimi K2.6 (Think): the chain I, its values alone C C
+arxivmath-0126 problem 7, Kimi K2.5 (Think): the chain I, its values alone C C
+arxivmath-0126 problem 16, Kimi K2.5 (Think): the chain I, its values alone C C
+arxivmath-0126 problem 4, Kimi K2.5 (Think): the chain I, its values alone C C
+arxivmath-0126 problem 4, Kimi K2.5 (Think): the chain I, its values alone C C
+arxivmath-0126 problem 4, Kimi K2.5 (Think): the chain I, its values alone C C
+arxivmath-0126 problem 7, GPT-5.5 (xhigh): the chain I, its values alone C C
+arxivmath-0126 problem 16, GPT-5.2 (high): the chain I, its values alone C C
+arxivmath-0126 problem 16, GPT-5.2 (high): the chain I, its values alone C C
+arxivmath-0126 problem 4, GPT-5.2 (high): the chain I, its values alone C C
+arxivmath-0126 problem 7, GPT-5.4 (xhigh): the chain I, its values alone C C
+arxivmath-0126 problem 9, GPT-5.4 (xhigh): the chain I, its values alone I C C
+arxivmath-0226 problem 13, Claude-Opus-4.8 (max): the chain I, its values alone C C
+arxivmath-0226 problem 13, Claude-Opus-4.8 (max): the chain I, its values alone C C
+arxivmath-0226 problem 13, Claude-Opus-4.8 (max): the chain I, its values alone C C
+arxivmath-0226 problem 9, Claude-Opus-4.8 (max): the chain I, its values alone C C
+arxivmath-0226 problem 9, Claude-Opus-4.8 (max): the chain I, its values alone C C
+arxivmath-0226 problem 29, Claude-Opus-4.8 (max): the chain I, its values alone C C
+arxivmath-0226 problem 29, Claude-Opus-4.8 (max): the chain I, its values alone C C
+arxivmath-0226 problem 9, GPT-5.5 (xhigh): the chain I, its values alone C C
+arxivmath-0226 problem 9, GPT-5.5 (xhigh): the chain I, its values alone C C
+arxivmath-0226 problem 9, GPT-5.5 (xhigh): the chain I, its values alone C C
+arxivmath-0226 problem 13, GPT-5.2 (high): the chain I, its values alone I C C
+arxivmath-0226 problem 13, GPT-5.4-Pro (xhigh): the chain I, its values alone C C
+arxivmath-0226 problem 13, GPT-5.4-Pro (xhigh): the chain I, its values alone C C
+arxivmath-0226 problem 13, GPT-5.4-Pro (xhigh): the chain I, its values alone C C
+arxivmath-0226 problem 13, GPT-5.4-Pro (xhigh): the chain I, its values alone C C
+arxivmath-0226 problem 11, GPT-5.4-Pro (xhigh): the chain I, its values alone I I
+arxivmath-0226 problem 9, GPT-5.4-Pro (xhigh): the chain I, its values alone C C
+arxivmath-0226 problem 9, GPT-5.4-Pro (xhigh): the chain I, its values alone C C
+arxivmath-0226 problem 6, GPT-5.4-Pro (xhigh): the chain I, its values alone C C
+arxivmath-0226 problem 13, GPT-5.4 (xhigh): the chain I, its values alone C C
+arxivmath-0226 problem 13, GPT-5.4 (xhigh): the chain I, its values alone C C
+arxivmath-0226 problem 13, GPT-5.4 (xhigh): the chain I, its values alone C C
+arxivmath-0226 problem 21, GPT-5.4 (xhigh): the chain I, its values alone I C
+arxivmath-0226 problem 9, GPT-5.4 (xhigh): the chain I, its values alone C C
+arxivmath-0226 problem 29, GPT-5.4 (xhigh): the chain I, its values alone C C
+arxivmath-0226 problem 9, GLM 5.2: the chain I, its values alone C C
+all 38: marked right by MathArena 38, by math() 0
+those with no approximation, whose every value math() marks right alone: marked right by MathArena 31, by math() 0
+of these, every value equals MathArena's right answer by exact algebra: 31
+the others: 3 hold an approximation, 4 hold a part that math() does not mark right alone
