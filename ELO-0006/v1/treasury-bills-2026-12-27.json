@@ -1,0 +1,78 @@
+{
+ "source": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/auctions_query?fields=cusip%2Csecurity_term%2Cissue_date%2Cmaturity_date%2Chigh_discnt_rate%2Chigh_investment_rate%2Cprice_per100&filter=security_type%3Aeq%3ABill%2Cissue_date%3Ain%3A%282023-06-15%2C2024-06-13%29&sort=issue_date%2Cmaturity_date",
+ "fetched": "2026-12-27",
+ "data": [
+  {
+   "cusip": "912796Y29",
+   "security_term": "42-Day",
+   "issue_date": "2023-06-15",
+   "maturity_date": "2023-07-27",
+   "high_discnt_rate": "5.020000",
+   "high_investment_rate": "5.134000",
+   "price_per100": "99.414333"
+  },
+  {
+   "cusip": "912796CQ0",
+   "security_term": "13-Week",
+   "issue_date": "2023-06-15",
+   "maturity_date": "2023-09-14",
+   "high_discnt_rate": "5.150000",
+   "high_investment_rate": "5.305000",
+   "price_per100": "98.698194"
+  },
+  {
+   "cusip": "912797FU6",
+   "security_term": "26-Week",
+   "issue_date": "2023-06-15",
+   "maturity_date": "2023-12-14",
+   "high_discnt_rate": "5.155000",
+   "high_investment_rate": "5.381000",
+   "price_per100": "97.393861"
+  },
+  {
+   "cusip": "912797FS1",
+   "security_term": "52-Week",
+   "issue_date": "2023-06-15",
+   "maturity_date": "2024-06-13",
+   "high_discnt_rate": "4.930000",
+   "high_investment_rate": "5.208000",
+   "price_per100": "95.015222"
+  },
+  {
+   "cusip": "912797JT5",
+   "security_term": "42-Day",
+   "issue_date": "2024-06-13",
+   "maturity_date": "2024-07-25",
+   "high_discnt_rate": "5.270000",
+   "high_investment_rate": "5.376000",
+   "price_per100": "99.385167"
+  },
+  {
+   "cusip": "912797KK2",
+   "security_term": "13-Week",
+   "issue_date": "2024-06-13",
+   "maturity_date": "2024-09-12",
+   "high_discnt_rate": "5.250000",
+   "high_investment_rate": "5.395000",
+   "price_per100": "98.672917"
+  },
+  {
+   "cusip": "912797LP0",
+   "security_term": "26-Week",
+   "issue_date": "2024-06-13",
+   "maturity_date": "2024-12-12",
+   "high_discnt_rate": "5.165000",
+   "high_investment_rate": "5.377000",
+   "price_per100": "97.388806"
+  },
+  {
+   "cusip": "912797LN5",
+   "security_term": "52-Week",
+   "issue_date": "2024-06-13",
+   "maturity_date": "2025-06-12",
+   "high_discnt_rate": "4.915000",
+   "high_investment_rate": "5.177000",
+   "price_per100": "95.030389"
+  }
+ ]
+}

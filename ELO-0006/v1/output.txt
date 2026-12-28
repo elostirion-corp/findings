@@ -1,0 +1,11 @@
+financetoolkit 2.4.5
+912796Y29 42-Day  issued 2023-06-15, due 2023-07-27,  42 days; a year from the issue date has 366 days | discount rate 5.020 | Treasury 5.134 | by the Treasury's rule 5.134 | financetoolkit 5.120 | difference -0.014
+912796CQ0 13-Week issued 2023-06-15, due 2023-09-14,  91 days; a year from the issue date has 366 days | discount rate 5.150 | Treasury 5.305 | by the Treasury's rule 5.305 | financetoolkit 5.290 | difference -0.015
+912797FU6 26-Week issued 2023-06-15, due 2023-12-14, 182 days; a year from the issue date has 366 days | discount rate 5.155 | Treasury 5.381 | by the Treasury's rule 5.381 | financetoolkit 5.366 | difference -0.015
+912797FS1 52-Week issued 2023-06-15, due 2024-06-13, 364 days; a year from the issue date has 366 days | discount rate 4.930 | Treasury 5.208 | by the Treasury's rule 5.208 | financetoolkit 5.193 | difference -0.015
+912797JT5 42-Day  issued 2024-06-13, due 2024-07-25,  42 days; a year from the issue date has 365 days | discount rate 5.270 | Treasury 5.376 | by the Treasury's rule 5.376 | financetoolkit 5.376 | difference 0.000
+912797KK2 13-Week issued 2024-06-13, due 2024-09-12,  91 days; a year from the issue date has 365 days | discount rate 5.250 | Treasury 5.395 | by the Treasury's rule 5.395 | financetoolkit 5.395 | difference 0.000
+912797LP0 26-Week issued 2024-06-13, due 2024-12-12, 182 days; a year from the issue date has 365 days | discount rate 5.165 | Treasury 5.377 | by the Treasury's rule 5.377 | financetoolkit 5.377 | difference 0.000
+912797LN5 52-Week issued 2024-06-13, due 2025-06-12, 364 days; a year from the issue date has 365 days | discount rate 4.915 | Treasury 5.177 | by the Treasury's rule 5.177 | financetoolkit 5.177 | difference 0.000
+issued 2023-06-15: 4 bills, financetoolkit differs from the Treasury on 4
+issued 2024-06-13: 4 bills, financetoolkit differs from the Treasury on 0
