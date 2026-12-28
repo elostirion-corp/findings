@@ -1,0 +1,9 @@
+verifiers 0.5.2 | math-verify 0.9.0 | vfm_423001_8ImZfIX7 of SYNTHETIC-1
+the question: Find all strictly positive integers \(a\) and \(b\) such that \(ab^2 + b + 7\) divides \(a^2b + a + b\).
+the right answer   (11,1), (49,1), \left(7 k^{2}, 7 k\right) \text{ for any integer } k
+the model's answer (a, b) = (7m^2, 7m) \text{ for some positive integer } m
+solutions up to a = 2000 and b = 200: 18, of the form (7m^2, 7m): 16, left out by the model: (11, 1), (49, 1)
+the mark it earns: 0.0
+the mark verifiers gives: 1.0
+what is read in the right answer: 7 | in the model's answer: 7
+the mark when the closing words are left off both: 0.0 | off the model's answer alone: 0.0 | off the right answer alone: 0.0
