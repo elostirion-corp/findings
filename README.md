@@ -30,4 +30,4 @@ One folder for each finding, by its number, and in it one for each version: `v1`
 
 [Open an issue](https://github.com/elostirion-corp/findings/issues/new) and name the finding and the source. A finding that proves wrong is marked withdrawn, with the reason, and stays in the list.
 
-<sub>Elostirion Corporation, being formed in Delaware, answers for every report it sends. The programs of the projects named here belong to their owners.</sub>
+<sub>Elostirion Corporation, a Delaware corporation, answers for every report it sends. The programs of the projects named here belong to their owners.</sub>
