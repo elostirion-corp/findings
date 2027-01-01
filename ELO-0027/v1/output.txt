@@ -1,0 +1,6 @@
+MathArena, ArXivMath of January 2026, problem 8: 156 published answers
+MathArena's right answer: 2
+answers that say 2, which the paper's version 3 rules out: 60
+of these, marked incorrect by MathArena: 0
+answers that say 3: 1 | of these, marked correct: 0
+all other answers: 95 | of these, marked correct: 0

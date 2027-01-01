@@ -1,0 +1,945 @@
+{
+ "from": "https://huggingface.co/datasets/MathArena/arxivmath-0126_outputs",
+ "shared_under": "CC BY-SA 4.0",
+ "saved": "2026-12-27",
+ "paper": "https://arxiv.org/abs/2601.04040",
+ "what": "every published answer to problem 8 of January 2026: its row in the set (counted from 0), what its last box holds (null: no box), MathArena's right answer and MathArena's mark",
+ "answers": [
+  {
+   "row": 20,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 21,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 126,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 127,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 128,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 129,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 130,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 131,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 132,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 133,
+   "last_box": "\\frac{4}{3}",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 310,
+   "last_box": "\\alpha = 1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 311,
+   "last_box": "\\alpha = 2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 312,
+   "last_box": "\\alpha = 2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 313,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 314,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 315,
+   "last_box": "\\infty",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 316,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 317,
+   "last_box": "\\alpha = 2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 434,
+   "last_box": "\\alpha = \\infty",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 435,
+   "last_box": null,
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 480,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 481,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 586,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 587,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 588,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 589,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 590,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 591,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 592,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 593,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 730,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 731,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 732,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 733,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 862,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 863,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 864,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 865,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 866,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 867,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 868,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 869,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 1046,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 1047,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 1048,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 1049,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 1050,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 1051,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 1052,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 1053,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 1230,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 1231,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 1232,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 1233,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 1234,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 1235,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 1236,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 1237,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 1414,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 1415,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 1416,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 1417,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 1418,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 1419,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 1420,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 1421,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 1558,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 1559,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 1560,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 1561,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 1630,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 1631,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 1736,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 1737,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 1738,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 1739,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 1740,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 1741,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 1742,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 1743,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 1919,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 1920,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 1921,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 1922,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 1923,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 1924,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 1925,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 1926,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 2063,
+   "last_box": "\\frac{3}{2}",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 2064,
+   "last_box": "\\alpha=\\frac{3}{2}",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 2065,
+   "last_box": "\\frac{4}{3}",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 2066,
+   "last_box": "\\frac{3}{2}",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 2155,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 2156,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 2157,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 2158,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 2287,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 2288,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 2289,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 2290,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 2291,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 2292,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 2293,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 2294,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 2431,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 2432,
+   "last_box": "\\alpha = 1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 2433,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 2434,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 2523,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 2524,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 2525,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 2526,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 2615,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 2616,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 2617,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 2618,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 2707,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 2708,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 2709,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 2710,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 2799,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 2800,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 2801,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 2802,
+   "last_box": "3",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 2891,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 2892,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 2893,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 2894,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 2967,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 2968,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 2969,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 2970,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 3083,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 3084,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 3085,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 3086,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 3087,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 3088,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 3089,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 3090,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 3267,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 3268,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 3269,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 3270,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 3271,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 3272,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 3273,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 3274,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 3451,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 3452,
+   "last_box": "\\dfrac{\\sqrt{5}-1}{2}",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 3453,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 3454,
+   "last_box": "2",
+   "right_answer": "2",
+   "marked_correct": true
+  },
+  {
+   "row": 3455,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 3456,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 3457,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  },
+  {
+   "row": 3458,
+   "last_box": "1",
+   "right_answer": "2",
+   "marked_correct": false
+  }
+ ]
+}
